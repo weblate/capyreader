@@ -251,8 +251,8 @@
     <string name="widget_headlines_account_error">Πρόσθεσε ένα λογαριασμό πρώτα</string>
     <string name="folder_action_delete_confirm">Διαγραφή</string>
     <string name="folder_name_title">\'Ονομα</string>
-    <string name="folder_action_edit_success">Ετικέτα ενημερώθηκε</string>
-    <string name="folder_action_edit_error">Σφάλμα ενημέρωσης ετικέτας</string>
+    <string name="folder_action_edit_success">Φάκελος ενημερώθηκε</string>
+    <string name="folder_action_edit_error">Σφάλμα ενημέρωσης φακέλου</string>
     <string name="actions_copy_link">Αντιγραφή συνδέσμου</string>
     <string name="actions_share_link">Κοινοποίηση συνδέσμου</string>
     <string name="widget_receiver_headlines_title">Επικεφαλίδες</string>
@@ -288,7 +288,7 @@
     <string name="filter_read_later">Αποθηκεύτηκε για Αργότερα</string>
     <string name="article_actions_save_for_later">Αποθήκευση για Αργότερα</string>
     <string name="saved_for_later_success">Αποθηκεύτηκε για Αργότερα</string>
-    <string name="folder_action_delete_message">Σίγουρα θες να διαγράψεις την ετικέτα \"%1$s\";</string>
+    <string name="folder_action_delete_message">Σίγουρα θες να διαγράψεις τον φάκελο \"%1$s\";</string>
     <string name="add_link_title">Προσθήκη Συνδέσμου</string>
     <string name="tab_add_feed">Προσθήκη Ροής</string>
     <string name="tab_save_page">Αποθήκευση Σελίδας</string>
@@ -375,4 +375,16 @@
     <string name="reader_play_audio">Αναπαραγωγή ήχου</string>
     <string name="reader_article_truncated">Αυτό το άρθρο είναι πολύ μεγάλο για να προβληθεί ολόκληρο.</string>
     <string name="reader_open_in_browser">Άνοιγμα σε περιηγητή</string>
+    <string name="notifications_channel_title_sync_failure">Αποτυχίες συγχρονισμού</string>
+    <string name="sync_failure_title">Δεν είναι δυνατή η σύνδεση με %1$s</string>
+    <plurals name="sync_failure_message">
+        <item quantity="one">Τελευταίος συγχρονισμός %d ώρα πριν</item>
+        <item quantity="many">Dernière synchronisation il y a %d heures</item>
+        <item quantity="other">Τελευταίος συγχρονισμός %d ώρες πριν</item>
+    </plurals>
+    <string name="sync_failure_message_never_synced">Ελέγξτε τη σύνδεσή σας</string>
+    <string name="sync_failure_retry_action">Δοκιμή ξανά</string>
+    <string name="sync_failure_retrying">Δοκιμή…</string>
+    <string name="sync_failure_waiting_for_wifi">Αναμονή για Wi-Fi</string>
+    <string name="settings_reader_render_math_title">Αποτύπωση μαθηματικών τύπων (Πειραματικό)</string>
 </resources>
