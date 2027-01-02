@@ -325,10 +325,10 @@
     <string name="filter_read_later">Enregistré pour plus tard</string>
     <string name="article_actions_save_for_later">Enregistrer pour plus tard</string>
     <string name="saved_for_later_success">Enregistré pour plus tard</string>
-    <string name="folder_action_delete_message">Êtes-vous sûr de vouloir supprimer le tag « %1$s » ?</string>
+    <string name="folder_action_delete_message">Êtes-vous sûr de vouloir supprimer le dossier « %1$s » ?</string>
     <string name="folder_action_delete_confirm">Supprimer</string>
-    <string name="folder_action_edit_success">Tag mis à jour</string>
-    <string name="folder_action_edit_error">Erreur lors de la mise à jour du tag</string>
+    <string name="folder_action_edit_success">Dossier mis à jour</string>
+    <string name="folder_action_edit_error">Erreur lors de la mise à jour du dossier</string>
     <string name="folder_name_title">Nom</string>
     <string name="delete_folder_error">Erreur lors de la suppression du dossier</string>
     <string name="article_list_swipe_mark_all_read">Tout marquer comme lu</string>
@@ -380,4 +380,15 @@
     <string name="settings_e_ink_keep_screen_on_subtitle">Empêcher l\'écran de s\'éteindre lors de la lecture d\'un article</string>
     <string name="article_list_row_swipe_share">Partager l\'article</string>
     <string name="settings_reader_render_math_title">Rendre les formules mathématiques (Expérimental)</string>
+    <string name="notifications_channel_title_sync_failure">Échecs de synchronisation</string>
+    <string name="sync_failure_title">Impossible d’atteindre %1$s</string>
+    <plurals name="sync_failure_message">
+        <item quantity="one">Dernière synchronisation il y a %d heure</item>
+        <item quantity="many">Dernière synchronisation il y a %d heures</item>
+        <item quantity="other">Dernière synchronisation il y a %d heures</item>
+    </plurals>
+    <string name="sync_failure_message_never_synced">Vérifiez votre connexion</string>
+    <string name="sync_failure_retry_action">Réessayer</string>
+    <string name="sync_failure_retrying">Nouvelle tentative…</string>
+    <string name="sync_failure_waiting_for_wifi">En attente du Wi-Fi</string>
 </resources>
