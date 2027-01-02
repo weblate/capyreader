@@ -243,10 +243,10 @@
     <string name="media_share_failure">Bild teilen fehlgeschlagen</string>
     <string name="feed_nav_drawer_refresh_all">Alle aktualisieren</string>
     <string name="delete_folder_error">Fehler beim Löschen</string>
-    <string name="folder_action_delete_message">Bist Du sicher, dass Du \"%1$s\" löschen möchtest?</string>
+    <string name="folder_action_delete_message">Bist Du sicher, dass Du den Ordner \"%1$s\" löschen möchtest?</string>
     <string name="folder_name_title">Name</string>
-    <string name="folder_action_edit_success">Bezeichnung aktualisiert</string>
-    <string name="folder_action_edit_error">Fehler bei der Aktualisierung der Bezeichnung</string>
+    <string name="folder_action_edit_success">Ordner aktualisiert</string>
+    <string name="folder_action_edit_error">Fehler bei der Aktualisierung des Ordners</string>
     <string name="folder_action_delete_confirm">Löschen</string>
     <string name="feed_nav_drawer_title">Feeds</string>
     <string name="filters_supporting_text">Artikel entfernen welche dieses Schlagwort im Titel oder Inhalt enthalten</string>
@@ -378,4 +378,16 @@
     <string name="article_list_row_swipe_share">Artikel teilen</string>
     <string name="settings_e_ink_keep_screen_on_title">Bildschirm aktiv halten</string>
     <string name="settings_e_ink_keep_screen_on_subtitle">Ausschalten des Bildschirms beim Lesen eines Artikels verhindern</string>
+    <string name="notifications_channel_title_sync_failure">Synchronisierungsfehler</string>
+    <string name="sync_failure_title">Kann %1$s nicht erreichen</string>
+    <plurals name="sync_failure_message">
+        <item quantity="one">Zuletzt vor %d h synchronisiert</item>
+        <item quantity="many">Last synced %d hours ago</item>
+        <item quantity="other">Zuletzt vor %d h synchronisiert</item>
+    </plurals>
+    <string name="sync_failure_message_never_synced">Überprüfe deine Verbindung</string>
+    <string name="sync_failure_retry_action">Erneut versuchen</string>
+    <string name="sync_failure_retrying">Wird erneut versucht…</string>
+    <string name="sync_failure_waiting_for_wifi">Warte auf das WLAN</string>
+    <string name="settings_reader_render_math_title">Zeige mathematische Formeln an (experimentell)</string>
 </resources>
